@@ -1,0 +1,6 @@
+[Unit]
+Description=Primary application database
+
+[Service]
+ExecStart=/app/services/db.sh
+Type=simple

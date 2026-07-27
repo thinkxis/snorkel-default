@@ -1,0 +1,8 @@
+[Unit]
+Description=Public HTTP API
+After=cache-warmer
+Requires=cache-warmer
+
+[Service]
+ExecStart=/app/services/api.sh
+Type=simple

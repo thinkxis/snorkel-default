@@ -1,0 +1,7 @@
+[Unit]
+Description=Warms the read-through cache once the database is available
+After=db.service
+
+[Service]
+ExecStart=/app/services/cache-warmer.sh
+Type=simple
